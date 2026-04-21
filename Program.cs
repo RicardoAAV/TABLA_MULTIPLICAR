@@ -1,20 +1,20 @@
 ﻿
 // la solicitud del numero de la cual se realizara la tabala 
 Console.WriteLine("ingrese el número para generar la tabla : ");
-int numero = int.Parse(Console.ReadLine());
+int num = int.Parse(Console.ReadLine());
 
 
-Console.WriteLine($"\n-- Tabla de {numero} ---"); // "$" determina que esta linia se colocara varialbles 
+Console.WriteLine($"\n-- Tabla de {num} ---"); // "$" determina que esta linia se colocara varialbles 
 
 for (int i = 0; i <= 10; i++) // determinando el valor de la multiplicasion del 1 al 10
 {
-    int resultado = numero * i;
-    if (resultado < 20)
+    int res = num * i;
+    if (res < 20)
     {
-        Console.WriteLine($"{numero} x {i} = {resultado} (Resultado Bajo)");
+        Console.WriteLine($"{num} x {i} = {res} [Rago Bajo]");
     }else
     {
-        if (resultado <= 50) Console.WriteLine($"{numero} x {i} = {resultado} (Resultado Medio)");
-        else Console.WriteLine($"{numero} x {i} = {resultado} (Resultado Alto)");
+        if (res <= 50) Console.WriteLine($"{num} x {i} = {res} [Rango Medio]");
+        else Console.WriteLine($"{num} x {i} = {res} [Rango Alto]");
     }
 }
