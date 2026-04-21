@@ -9,4 +9,8 @@ Console.WriteLine($"\n-- Tabla de {numero} ---"); // "$" determina que esta lini
 for (int i = 0; i <= 10; i++) // determinando el valor de la multiplicasion del 1 al 10
 {
     int resultado = numero * i;
+    if (resultado < 20)
+    {
+        Console.WriteLine($"{numero} x {i} = {resultado}");
+    }
 }
