@@ -14,6 +14,7 @@ for (int i = 0; i <= 10; i++) // determinando el valor de la multiplicasion del 
         Console.WriteLine($"{numero} x {i} = {resultado} (Resultado Bajo)");
     }else
     {
-        Console.WriteLine($"{numero} x {i} = {resultado}");
+        if (resultado <= 50) Console.WriteLine($"{numero} x {i} = {resultado} (Resultado Medio)");
+        else Console.WriteLine($"{numero} x {i} = {resultado} (Resultado Alto)");
     }
 }
