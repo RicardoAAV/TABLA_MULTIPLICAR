@@ -6,3 +6,7 @@ int numero = int.Parse(Console.ReadLine());
 
 Console.WriteLine($"\n-- Tabla de {numero} ---"); // "$" determina que esta linia se colocara varialbles 
 
+for (int i = 0; i <= 10; i++) // determinando el valor de la multiplicasion del 1 al 10
+{
+    int resultado = numero * i;
+}
